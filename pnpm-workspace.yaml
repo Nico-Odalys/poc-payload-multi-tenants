@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: false
+  sharp: false
+  unrs-resolver: false
+
+onlyBuiltDependencies:
+  - sharp
+  - esbuild
+  - unrs-resolver
